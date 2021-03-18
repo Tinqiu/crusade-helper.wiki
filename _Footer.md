@@ -1,0 +1,1 @@
+Back to home: [home](https://github.com/Tinqiu/crusade-helper/wiki/Home)
