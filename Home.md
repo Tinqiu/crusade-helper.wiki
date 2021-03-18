@@ -1,4 +1,4 @@
 Welcome to the crusade-helper wiki!
 
 Links:
-Concepts
+* [Concepts](https://github.com/Tinqiu/crusade-helper/wiki/Concepts)
